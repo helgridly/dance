@@ -12,7 +12,7 @@ permalink: /how
 
 * YT Music, Spotify, Bandcamp, Beatport, Soundeo
     * How to tune the algorithm so it gives you better recommendations
-* Exploration: [Artist Averager](https://spotifytrack.net/artist-averager.html), [Music Galaxy](https://galaxy.spotifytrack.net/), [Musicroamer](https://musicroamer.com/), [Every Noise At Once](https://everynoise.com/)
+* Exploration: [Artist Averager](https://spotifytrack.net/artist-averager.html), [Music Galaxy](https://galaxy.spotifytrack.net/), [Musicroamer](https://musicroamer.com/), [Every Noise At Once](https://everynoise.com/), [chosic](https://chosic.com)
 * Key / BPM / style search: [Tunebat Advanced](https://tunebat.com/Advanced), [songdata.io](https://songdata.io/)
 
 ### Organization
